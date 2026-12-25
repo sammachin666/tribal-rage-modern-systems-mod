@@ -1,5 +1,7 @@
 """Reversible patches for the playable copy of TribalRage.exe (close the game first).
 
+For Sarah. My first ever mod is dedicated to her.  (thx - machin.e)
+
   python tools/patch.py status
   python tools/patch.py apply  attack-odds
   python tools/patch.py revert attack-odds

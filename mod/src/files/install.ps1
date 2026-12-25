@@ -1,3 +1,4 @@
+# For Sarah. My first ever mod is dedicated to her.  (thx - machin.e)
 # Installs the mod into a new folder using your own copy of Tribal Rage 1.02,
 # or adds the cutscenes to an existing install. Nothing on your disc is modified.
 param(

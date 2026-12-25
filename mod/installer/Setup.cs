@@ -115,7 +115,8 @@ class Setup : Form
         Words("MODERN SYSTEMS MOD  " + version, 16, 540, 380, 30, Green, Px(20, FontStyle.Bold));
         Words("thx - machin.e", 396, 540, 132, 30, Yellow, Px(16, FontStyle.Bold)).TextAlign = ContentAlignment.TopRight;
         Words("Unofficial fan project. You need your own copy of Tribal Rage 1.02.\nThe picture above is read from your disc.",
-            16, 574, 512, 44, Pale);
+            16, 574, 512, 34, Pale);
+        Words("For Sarah, with love. My first ever mod.", 16, 612, 512, 22, Yellow, Px(14, FontStyle.Bold));
 
         Heading("1.  Your Tribal Rage 1.02 disc", 14);
         sourceBox = Input(548, 40, 300); sourceBox.ReadOnly = true;

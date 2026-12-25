@@ -1,5 +1,7 @@
 """Build the distributable mod package: mod/dist/<name>.zip
 
+For Sarah. My first ever mod is dedicated to her.  (thx - machin.e)
+
 The package holds only our own changes: the bytes of the playtested Normal build that differ
 from the original 1.02 exe. No game files, and none of the original game's bytes.
 

@@ -2,6 +2,8 @@ TRIBAL RAGE - MODERN SYSTEMS MOD  (0.1 beta)
 thx - machin.e
 ============================================
 
+For Sarah. My first ever mod is dedicated to her.
+
 This mod fixes the original cutscenes and removes the grey borders around menu items.
 It also rebalances the 1998 strategy game Tribal Rage for current Windows.
 This download contains NO game files. You need your own copy of Tribal Rage version 1.02

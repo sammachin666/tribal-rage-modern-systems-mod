@@ -2,6 +2,8 @@
 
 Source for a fan mod for **Tribal Rage 1.02** (TalonSoft / Disintegrator, 1998). thx - machin.e
 
+> For Sarah. My first ever mod is dedicated to her.
+
 The mod fixes the original cutscenes, removes the grey borders around menu items, and rebalances
 the game (tougher mines and buildings, a more aggressive computer player, a campaign money floor).
 It also includes an installer that works on 64-bit Windows, where the disc's own 16-bit installer cannot run.

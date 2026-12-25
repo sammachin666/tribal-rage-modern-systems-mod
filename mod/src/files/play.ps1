@@ -1,3 +1,4 @@
+# For Sarah. My first ever mod is dedicated to her.  (thx - machin.e)
 # Starts the modded game: finds or mounts your Tribal Rage disc, points the game at it, runs it.
 $ErrorActionPreference = 'Stop'
 $game = Split-Path $PSScriptRoot -Parent
