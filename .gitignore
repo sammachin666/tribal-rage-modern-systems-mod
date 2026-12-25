@@ -1,0 +1,15 @@
+# Only our own code goes in this repository. Everything else (game files, disc image, downloads,
+# decoded game data, the built zip, screenshots) is excluded by default.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/tools/
+!/mod/
+/tools/pylib/
+/tools/tests/*.pkl
+__pycache__/
+*.pyc
+/mod/dist/
+/mod/moddb/preview-*.png
+/tools/tests/
